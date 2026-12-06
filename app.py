@@ -1,6 +1,7 @@
 from flask import Flask, redirect, render_template, url_for
 from database import *
-
+import random
+import string
 
 app = Flask(__name__)
 
@@ -16,4 +17,4 @@ def home():
 
 
 if __name__ == '__main__':
-    create_app().run(debug=True)
+    app.run(debug=True)
